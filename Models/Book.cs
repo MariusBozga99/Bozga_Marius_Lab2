@@ -10,7 +10,6 @@ namespace Bozga_Marius_Lab2.Models
         [Display(Name = "Book Title")]
         public string Title { get; set; }
 
-
         [Column(TypeName = "decimal(6, 2)")]
         public decimal Price { get; set; }
 
@@ -22,5 +21,7 @@ namespace Bozga_Marius_Lab2.Models
 
         public int? AuthorID { get; set; }
         public Author? Author { get; set; }
+
+        public ICollection<BookCategory>? BookCategories { get; set; }
     }
 }
